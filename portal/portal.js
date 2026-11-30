@@ -217,9 +217,9 @@ async function renderAdmin() {
       const r = results[id];
       return `<div class="portal-match" data-id="${id}" data-league="${key}" data-fixture="${f.id}">
         <span class="portal-team home">${esc(f.home)}</span>
-        <input type="number" class="hs" min="0" max="${league.pointsPerMatch}" value="${r?.hs ?? ""}" aria-label="${esc(f.home)} score">
+        <input type="number" class="hs" min="${key === "a" ? -3 : -5}" max="${league.pointsPerMatch}" value="${r?.hs ?? ""}" aria-label="${esc(f.home)} score">
         <span>-</span>
-        <input type="number" class="as" min="0" max="${league.pointsPerMatch}" value="${r?.as ?? ""}" aria-label="${esc(f.away)} score">
+        <input type="number" class="as" min="${key === "a" ? -3 : -5}" max="${league.pointsPerMatch}" value="${r?.as ?? ""}" aria-label="${esc(f.away)} score">
         <span class="portal-team">${esc(f.away)}</span>
         ${r ? `<span class="badge done">Saved</span>` : `<span class="badge">Not entered</span>`}
         ${extrasBlock(f, r)}
@@ -300,13 +300,36 @@ async function saveScores(existing) {
       continue;
     }
 
-    const hs = Number(hsText), as = Number(asText);
-    if (hsText === "" || asText === "" || !Number.isInteger(hs) || !Number.isInteger(as) || hs < 0 || as < 0) {
-      return message(`Enter both scores for ${label}'s match.`, "error");
-    }
-    if (hs + as !== league.pointsPerMatch) {
-      return message(`${label}'s match: scores must add up to ${league.pointsPerMatch}.`, "error");
-    }
+const hs = Number(hsText), as = Number(asText);
+
+if (hsText === "" || asText === "" ||
+    !Number.isInteger(hs) || !Number.isInteger(as)) {
+  return message(`Enter both scores for ${label}'s match.`, "error");
+}
+
+// Normal match result
+const normalResult =
+  hs >= 0 &&
+  as >= 0 &&
+  hs + as === league.pointsPerMatch;
+
+// Forfeit result
+const forfeitResult = row.dataset.league === "a"
+  ? (
+      (hs === 6 && as === -3) ||
+      (hs === -3 && as === 6)
+    )
+  : (
+      (hs === 10 && as === -5) ||
+      (hs === -5 && as === 10)
+    );
+
+if (!normalResult && !forfeitResult) {
+  return message(
+    `${label}'s match: invalid score. Enter a normal result or the correct forfeit result.`,
+    "error"
+  );
+}
     const old = existing[id];
     if (old?.hs === hs && old?.as === as &&
         MAX_TYPES.every(m => JSON.stringify(old[m.key] || []) === JSON.stringify(extras[m.key])) &&
