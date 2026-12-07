@@ -52,8 +52,8 @@ const CUP_DATA = {
         name: "Preliminary QF",
         date: "11 Dec 2026",
         matches: [
-          { id: "P1", home: null, away: null, hs: null, as: null },
-          { id: "P2", home: null, away: null, hs: null, as: null }
+          { id: "P1", home: "Bradley's B", away: "Hennelly's C", hs: null, as: null },
+          { id: "P2", home: "Harte's", away: "McCarthy's", hs: null, as: null }
         ]
       },
       {
