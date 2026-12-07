@@ -20,10 +20,10 @@ const CUP_DATA = {
         name: "Quarter-Finals",
         date: "29 Jan 2027",
         matches: [
-          { id: "QF1", home: null, away: null, hs: null, as: null },
-          { id: "QF2", home: null, away: null, hs: null, as: null },
-          { id: "QF3", home: null, away: null, hs: null, as: null },
-          { id: "QF4", home: null, away: "BYE", hs: null, as: null }
+          { id: "QF1", home: "Hennelly's A", away: "Dicey's B", hs: null, as: null },
+          { id: "QF2", home: "Bradley's A", away: "Walsh's A", hs: null, as: null },
+          { id: "QF3", home: "Dicey's A", away: "BYE", hs: null, as: null },
+          { id: "QF4", home: "Mullins' A", away: "Hennelly's B", hs: null, as: null }
         ]
       },
       {
@@ -60,10 +60,10 @@ const CUP_DATA = {
         name: "Quarter-Finals",
         date: "29 Jan 2027",
         matches: [
-          { id: "QF1", home: null, away: null, hs: null, as: null },
-          { id: "QF2", home: null, away: null, hs: null, as: null },
-          { id: "QF3", home: null, away: { winner: "P1" }, hs: null, as: null },
-          { id: "QF4", home: null, away: { winner: "P2" }, hs: null, as: null }
+          { id: "QF1", home: { winner: "P1" }, away: "Walsh's B", hs: null, as: null },
+          { id: "QF2", home: "O'Donnell's A", away: "The Lady Gregory", hs: null, as: null },
+          { id: "QF3", home: "O'Donnell's B", away: "Mullins' B", hs: null, as: null },
+          { id: "QF4", home: "The Ledger Bar", away: { winner: "P2" }, hs: null, as: null }
         ]
       },
       {

@@ -173,8 +173,8 @@ function renderPlayer(player, team, index) {
         ${role ? `<small>${escapeHtml(role)}</small>` : ""}
       </span>
       <span class="player-stat-badges">
-        ${stats.oneEighties ? `<span class="stat-badge">🎯 ${stats.oneEighties} × 180</span>` : ""}
-        ${stats.bestCheckout ? `<span class="stat-badge">🔥 ${stats.bestCheckout} checkout</span>` : ""}
+        ${stats.oneEighties ? `<span class="stat-badge"> ${stats.oneEighties} × 180</span>` : ""}
+        ${stats.bestCheckout ? `<span class="stat-badge"> ${stats.bestCheckout} checkout</span>` : ""}
       </span>
     </li>`;
 }
