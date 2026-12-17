@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Sheets | Gort Darts League</title>
+    <link rel="icon" type="image/png" href="../assets/images/tab-logo.png">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">
+          <img src="../assets/images/logo-green.jpeg" alt="Gort Darts League logo">
+        </span>
+        <span>
+          GORT DARTS LEAGUE
+          <small>2026-2027 SEASON</small>
+        </span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../a-league/standings.html">A League</a>
+        <a href="../b-league/results.html">B League</a>
+        <a href="../cup/cup.html">Cup</a>
+        <div class="nav-dropdown">
+          <button class="dropdown-button" type="button">More ▾</button>
+          <div class="dropdown-menu">
+            <a href="../rules/rules.html">Rules</a>
+            <a href="../committee/committee.html">Committee</a>
+            <a href="../portal/portal.html">Admin Login</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-title">
+        <span class="eyebrow" id="ts-eyebrow">Team Sheets</span>
+        <h1 id="ts-title">Team Sheets</h1>
+        <p id="ts-subtitle"></p>
+      </section>
+      <p><a id="ts-back" class="link-button" href="../a-league/results.html">← Back to results</a></p>
+      <section id="teamsheet"></section>
+    </main>
+    <footer>
+      GORT DARTS LEAGUE
+      <span>2026-2027</span>
+    </footer>
+    <script src="../data/league-data.js"></script>
+    <script src="../data/team-data.js"></script>
+    <script src="../data/firebase-config.js"></script>
+    <script src="../assets/js/results-sync.js"></script>
+    <script src="../assets/js/navigation.js"></script>
+    <script type="module" src="teamsheet.js"></script>
+  </body>
+</html>
