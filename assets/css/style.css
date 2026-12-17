@@ -1816,3 +1816,19 @@ footer span {
   .cup-note { text-align: center; }
   .cup-round { flex-basis: 200px; }
 }
+
+/* ---------- Clickable result cards & team sheets ---------- */
+a.match-link { display: block; color: inherit; text-decoration: none; transition: transform .15s, border-color .15s; }
+a.match-link:hover, a.match-link:focus-visible { transform: translateY(-2px); border-color: var(--green); }
+.match-link-hint { margin-top: 12px; font-size: .78rem; color: var(--green); font-weight: 700; text-align: right; }
+
+.ts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.ts-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+.ts-card h2 { margin: 0 0 8px; }
+.ts-card h3 { margin: 18px 0 8px; color: var(--green); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+.ts-list { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.ts-amp { color: var(--green); font-weight: 800; margin: 0 4px; }
+.ts-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.ts-row select { flex: 1; min-width: 0; padding: 6px; }
+.ts-num { width: 22px; font-weight: 700; }
+.ts-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
