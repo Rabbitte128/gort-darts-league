@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const results = getResults(league).slice(-RESULTS_PER_TAB).reverse();
     $("#results-title").textContent = `Latest ${label} Results`;
     $("#home-results").innerHTML = results.length
-      ? resultCards(results, label)
+      ? resultCards(results, label, "")
       : `<p class="empty-state">No ${label} results yet. Check back after the first match night.</p>`;
     $("#results-view-all").href = `${folder}/results.html`;
     $("#results-view-all").textContent = `View all ${label} results →`;
