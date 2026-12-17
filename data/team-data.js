@@ -1,6 +1,6 @@
 const TEAM_DATA = {
   "Bradley's A": { league: "A League", established: "", about: "", 
-    players: ["Declan Fuery", "Tony Brennan", "Pete Cosgrove", "Alan Hynes", "Johnny Bowels", "Daniel Cunningham", "Andy James", "Sean Dolphin"] 
+    players: ["Declan Fuery", "Tony Brennan", "Pete Cosgrove", "Alan Hynes", "Johnny Bowels", "Daniel Cunningham", "Andy James", "Sean Dolphin", "Padraig Cooney"] 
 //    honours: [{title: "A League", years: "2024"}, {title: "Buddy Burke Cup", years: "2024"},{title: "A League", years: "2023"}, {title: "A League", years: "2022"}] 
   },
   "Dicey's A": { league: "A League", established: "", about: "", 
@@ -12,7 +12,7 @@ const TEAM_DATA = {
 //    honours: [{title: "B League", years: "2026"},{title: "Dave McGrath Cup", years: "2026"}, {title: "Dave McGrath Cup", years: "2024"}, {title: "B Shield", years: "2022"}, {title: "B Shield", years: "2016"}] 
   },
   "Hennelly's A": { league: "A League", established: "", about: "", 
-    players: ["Conor Hennelly", "Gerry Fahey", "Kieran Broderick", "Tom Finneran", "Mark Devon", "Padraic Curley", "Gerry O'Donoghue", "Peter Kililea"], 
+    players: ["Conor Hennelly", "Gerry Fahey", "Kieran Broderick", "Tom Finneran", "Mark Devon", "Padraic Curley", "Gerry O'Donoghue", "Peter Kililea", "Alan Minogue"], 
 //    honours: [{title: "A League", years: "2026"}, {title: "A League", years: "2025"},{title: "Buddy Burke Cup", years: "2025"}, {title: "Buddy Burke Cup", years: "2023"}, {title: "A League", years: "2016"}, {title: "A League", years: "2013"}, {title: "A League", years: "2011"}, {title: "A League", years: "2002"}] 
   },
   "Hennelly's B": { league: "A League", established: "", about: "", 
@@ -29,7 +29,7 @@ const TEAM_DATA = {
   },
 
   "Bradley's B": { league: "B League", established: "", about: "", 
-    players: ["Paul Stankard", "Liam Hanley", "Oisin Higgins", "Neil Gardiner", "Darragh Geoghegan", "Mark Curtin", "Alex O'Flynn", "David Holland", "Sean Bermingham"], 
+    players: ["Paul Stankard", "Liam Hanley", "Oisin Higgins", "Neil Gardiner", "Darragh Geoghegan", "Mark Curtin", "Mark Bruen", "David Holland", "Sean Bermingham"], 
     honours: [] 
   },
   "Harte's": { league: "B League", established: "", about: "", 
